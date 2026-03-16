@@ -1,0 +1,22 @@
+# Dependências do Node
+node_modules/
+
+# Logs do NPM/Yarn
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Arquivos gerados automaticamente pelo Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+cypress/reports/
+cypress/results/
+
+# Variáveis de Ambiente e Credenciais (Segurança)
+.env
+cypress.env.json
+
+# Arquivos de sistema operacional (Mac/Windows)
+.DS_Store
+Thumbs.db
